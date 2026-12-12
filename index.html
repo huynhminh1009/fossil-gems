@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#6b4228" />
+    <link rel="icon" href="data:," />
+    <title>Fossil &amp; Facet</title>
+  </head>
+  <body>
+    <main class="game" aria-label="Fossil and Facet">
+      <header class="masthead">
+        <h1>Fossil <em>&amp;</em> Facet</h1>
+        <div class="meters">
+          <div class="wallet"><span aria-hidden="true">◉</span> <strong id="coins">0</strong> <span>coins</span></div>
+          <div class="energy"><span aria-hidden="true">ϟ</span> <strong id="energy">8/8</strong> <span>energy</span></div>
+        </div>
+      </header>
+      <section id="screen" aria-label="Dig site">
+        <div id="intro"></div>
+        <div id="stage" hidden></div>
+        <div id="details"></div>
+        <p id="notice" class="notice" role="status"></p>
+      </section>
+      <nav class="tabs" aria-label="Game screens">
+        <button data-tab="dig" aria-pressed="true">
+          <svg viewBox="0 0 32 30" aria-hidden="true"><path fill="#8f5335" d="m7 24 14-15 3 3L10 28z"/><path fill="#9da1ad" d="M12 8 15 4q9-3 15 8l-2 2q-6-7-16-6Z"/></svg>
+          Dig
+        </button>
+        <button data-tab="museum" aria-pressed="false">
+          <svg viewBox="0 0 32 30" aria-hidden="true"><path fill="#f3d49d" d="m3 10 13-8 13 8v3H3zm3 13h20v4H6zM8 13h4v10H8zm6 0h4v10h-4zm6 0h4v10h-4z"/><path fill="none" d="M12 8h8"/></svg>
+          Museum
+        </button>
+        <button data-tab="cut" aria-pressed="false">
+          <svg viewBox="0 0 32 30" aria-hidden="true"><path fill="#63bcf6" d="m9 5 14 0 6 8-13 14L3 13z"/><path fill="#b6e9ff" d="m9 5 1 8h12l1-8m-13 8 6 14 6-14m-19 0h26"/></svg>
+          Cut
+        </button>
+      </nav>
+    </main>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
