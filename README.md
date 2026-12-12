@@ -15,5 +15,7 @@ npm run build
 ```
 
 Use Node.js 22.12+ or 24. Vite builds to `dist/` with relative asset URLs.
-For GitHub Pages, set **Settings → Pages → Source** to **GitHub Actions**. The
-Pages workflow tests and deploys the build on updates to `main`.
+The workflow tests and builds pull requests, and publishes `dist/` to the
+`gh-pages` branch on updates to `main`. For branch-based GitHub Pages, the
+source is **Deploy from a branch → gh-pages → / (root)**. GitHub does not
+trigger a Pages build from a branch push by the default Actions token.
