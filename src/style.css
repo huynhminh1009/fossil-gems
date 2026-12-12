@@ -108,7 +108,7 @@ h2 { font-size: 25px; line-height: 1.15; }
   font-weight: 850;
   line-height: 1;
 }
-.tabs button span { font-size: 24px; line-height: 30px; }
+.tabs svg { width: 30px; height: 28px; stroke: #67422b; stroke-width: 1.5; stroke-linejoin: round; }
 .tabs button[data-tab="museum"][aria-pressed="true"] { background: linear-gradient(#c9f1ff, #78b0ed); border-color: #4e80ba; }
 #screen[data-tab="cut"] { color: #fff3d4; background: #4c2b28; }
 #screen[data-tab="cut"] .eyebrow, #screen[data-tab="cut"] .notice { color: #f2c789; }
@@ -151,7 +151,7 @@ h2 { font-size: 25px; line-height: 1.15; }
 .stone span { color: var(--stone); text-shadow: 0 1px #502c59; font-size: 16px; }
 .empty { margin: 12px; text-align: center; font-size: 13px; }
 .exhibit {
-  padding: 14px 8px 22px;
+  padding: 20px 8px 32px;
   border-block: 3px solid #9e6949;
   background: radial-gradient(ellipse at 50% 15%, #f4e0be, transparent 55%), repeating-linear-gradient(90deg, #8f5f59 0 4%, #be9984 4% 32%);
 }
@@ -175,15 +175,15 @@ h2 { font-size: 25px; line-height: 1.15; }
   background: linear-gradient(#dba971, #ad7658);
   color: #321b16;
 }
-.pedestal svg { display: block; width: min(100%, 76px); margin: auto; }
+.pedestal svg { display: block; width: min(100%, 92px); margin: auto; }
 .pedestals { position: relative; }
 .pedestals::after { content: ''; position: absolute; inset: auto 5% -13px; height: 8px; border-bottom: 4px solid #863a3c; border-radius: 50%; }
 .map {
-  padding: 12px 8px 6px;
+  padding: 16px 8px 18px;
   background: radial-gradient(ellipse at 50% 42%, #fff0bb, #e7b879);
 }
 .site-card { padding: 4px 2px 6px; min-height: 109px; font-size: 11px; line-height: 1.15; }
-.site-card svg { display: block; width: 100%; max-width: 100px; height: 54px; margin: auto; }
+.site-card svg { display: block; width: 100%; max-width: 112px; height: 64px; margin: auto; }
 .site-card strong { display: block; font-size: 12px; margin-bottom: 5px; }
 .site-card small { font: inherit; font-weight: 800; border-radius: 8px; background: #ebac4f; padding: 2px 5px; display: inline-block; }
 .site-card.open small { background: #c8df8a; }

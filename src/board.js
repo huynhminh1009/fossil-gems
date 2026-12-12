@@ -95,7 +95,7 @@ function digBackdrop(g, site) {
   polygon(g, site.soil, [[0,29],[50,23],[96,26],[138,28],[181,22],[236,27],[279,24],[308,23],[360,31],[360,H],[0,H]]);
   polygon(g, 0xffe5aa, [[18,29],[34,12],[52,29]]);
   polygon(g, 0xaa6643, [[34,12],[44,29],[27,29]]);
-  brush(g, 322, 9, 0.68);
+  brush(g, 321, 16, 0.41);
 }
 
 function drawGrid(g, site, visit) {
